@@ -38,11 +38,7 @@
     * [X] Must be present
     * [X] Must be a string
     * [ ] Empty string is valid
-  - `ignoreList` field
-    * [X] Optional, allow missing
-    * [X] Must be an array
-    * [X] Array elements must be non-negative integers
-    * [X] Elements must not be out of bounds for the `sources` list
+  - `ignoreList` field: see below under "Ignore List"
   - [X] Extra unrecognized fields are allowed
 * Index maps
   - ? Must be mutually exclusive with non-index map?
@@ -92,7 +88,7 @@
   - [X] An ignore list is optional, may be missing
   - [X] An ignore list can't be a non-array value
     * [X] An ignore list can be empty
-    * [X] An ignore list entry must be a number
+    * [X] An ignore list entry must be a non-negative integer
     * [X] An ignore list entry cannot be out-of-bounds of the sources array
   - [X] Ignore list entries are detected and are present
   - [X] Items not specified in the ignore list don't show up as ignored
