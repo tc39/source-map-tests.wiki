@@ -39,10 +39,10 @@
     * [X] Must be a string
     * [ ] Empty string is valid
   - `ignoreList` field
-    * [ ] Optional, allow missing
-    * [ ] Must be an array
-    * [ ] Array elements must be non-negative integers
-    * [ ] Elements must not be out of bounds for the `sources` list
+    * [X] Optional, allow missing
+    * [X] Must be an array
+    * [X] Array elements must be non-negative integers
+    * [X] Elements must not be out of bounds for the `sources` list
   - [X] Extra unrecognized fields are allowed
 * Index maps
   - ? Must be mutually exclusive with non-index map?
