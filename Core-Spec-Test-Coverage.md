@@ -17,10 +17,10 @@
     * [X] Must be a number
     * [X] Must be 3
   - `file` field
-    * [ ] Optional, allow missing
+    * [X] Optional, allow missing
     * [ ] Must be a string? (spec is not clear)
   - `sourceRoot` field
-    * [ ] Optional, allow missing
+    * [X] Optional, allow missing
     * [ ] Must be a string? (spec is not clear)
   - `sources` field
     * [X] Must be present
