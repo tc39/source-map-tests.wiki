@@ -41,7 +41,7 @@
   - `ignoreList` field
     * [ ] Optional, allow missing
     * [ ] Must be an array
-    * [ ] Array elements must be numbers
+    * [ ] Array elements must be non-negative integers
     * [ ] Elements must not be out of bounds for the `sources` list
   - [X] Extra unrecognized fields are allowed
 * Index maps
