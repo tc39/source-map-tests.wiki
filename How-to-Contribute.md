@@ -27,5 +27,9 @@ If tests fail due to limitations in the implementation, there is a list of "skip
   * Update [[Core Spec Test Coverage]] as well once the PR lands
   
 ## Additional test harnesses
+
+(there are some instructions in the repo README for some of these)
+
   * Chrome: TODO
   * WebKit: TODO
+  * Firefox: note: this harness isn't maintained as it was superceded by the source-map library one.
