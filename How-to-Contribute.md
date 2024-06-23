@@ -4,7 +4,7 @@ Official repo: https://github.com/tc39/source-map-tests (this repo)
 
 `git clone https://github.com/tc39/source-map-tests.git`
 
-Test cases are described in `source-map-tests/source-map-spec-tests.json` (maybe we should change this to `core-spec-tests.json` or similar?)
+Test cases are described in `source-map-tests/source-map-spec-tests.json` (in the future maybe this may change to `core-spec-tests.json` or similar as we expect to have more test cases)
 The cases depend on resource files in `source-map-tests/resources` (usually a JS file and a source map file)
 
 ## To add a new test case
