@@ -104,7 +104,7 @@
   - [ ] The second occurence of a field segment in a line is mapped relative to the previous one.
   - [ ] When a new line starts, the generated column field resets to zero rather than being relative to the previous line.
   - [ ] For fields other than the generated column, a segment field that has occured once in a previous line is mapped relatively when it occurs in the next line.
-  - [ ] Ensure that a transitive source map mapping works as expected
+  - [X] Ensure that a transitive source map mapping works as expected
   - Index maps are correctly used in mappings
     * [ ] An index map with one sub-map will map correctly.
     * [X] An index map with multiple sub-maps will map correctly, with appropriate offsets for the second and later sub-maps.
