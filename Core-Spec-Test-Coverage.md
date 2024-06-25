@@ -1,7 +1,9 @@
 # Consumer / validator tests
 
+* Explicitly not tested
+  - Source map being an invalid JSON document (depending on the implementation, this may only test the test harness itself, rather than any interesting properties about the tool)
+
 * Encoding
-  - [ ] Source map must be a valid JSON document.
   - Base64 VLQ
     * VLQs should decode correctly
       - [X] A VLQ with a non-base64 character will fail to decode.
