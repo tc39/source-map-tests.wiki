@@ -116,3 +116,15 @@
   - [ ] If the source  URL is a relative URL, it is resolved relative to the source map path.
 * Wasm support
   - [ ] Create versions of the tests that use a Wasm source.
+
+# Proposals
+
+## Scopes proposal
+
+* Basic format validation
+  - `originalScopes` may be omitted (Q: must `originalScopes` and `generatedRanges` both be absent or present simultaneously?)
+  - `generatedRanges` may be omitted
+  - `originalScopes` must be an array (of strings)
+    * The length of `originalScopes` should be less than or equal to the length of `sources`
+    * Can entries be null?
+  - `generatedRanges` must be a string
