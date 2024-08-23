@@ -13,8 +13,8 @@
       - [X] A VLQ with a non-zero continuation bit with no further digits should fail to decode. ([test](../blob/main/resources/invalid-vlq-missing-continuation.js.map))
       - [X] A VLQ should decode with the correct order of digits (least to most significant).
       - [x] A long VLQ with many trailing zero digits will decode. ([test](../blob/main/resources/valid-mapping-large-vlq.js.map))
-    * [x] A VLQ exceeding the 32-bit size limit is invalid (note: the spec is unclear on the details of this limit)
-    * [x] A VLQ at exactly the 32-bit size limit should be decoded (positive and negative).
+    * [x] A VLQ exceeding the 32-bit size limit is invalid. ([test](../blob/main/resources/invalid-mapping-segment-original-column-too-large.js.map))
+    * [x] A VLQ at exactly the 32-bit size limit should be decoded (positive and negative). ([test](../blob/main/resources/valid-mapping-boundary-values.js.map))
 * Basic format
   - `version` field
     * [X] Must be present
