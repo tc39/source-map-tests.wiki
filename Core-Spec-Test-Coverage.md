@@ -7,11 +7,11 @@
   - Base64 VLQ
     * VLQs should decode correctly
       - [X] A VLQ with a non-base64 character will fail to decode.
-      - [ ] A VLQ with one digit and no continuation digits should decode.
-      - [ ] A negative VLQ with the sign bit set to 1 should decode.
-      - [ ] A VLQ with non-zero continuation bits (and more than one digit) should decode.
+      - [X] A VLQ with one digit and no continuation digits should decode.
+      - [X] A negative VLQ with the sign bit set to 1 should decode.
+      - [X] A VLQ with non-zero continuation bits (and more than one digit) should decode.
       - [X] A VLQ with a non-zero continuation bit with no further digits should fail to decode.
-      - [ ] A VLQ should decode with the correct order of digits (least to most significant).
+      - [X] A VLQ should decode with the correct order of digits (least to most significant).
       - [x] A long VLQ with many trailing zero digits will decode.
     * [x] A VLQ exceeding the 32-bit size limit is invalid (note: the spec is unclear on the details of this limit)
     * [x] A VLQ at exactly the 32-bit size limit should be decoded (positive and negative).
@@ -22,10 +22,10 @@
     * [X] Must be 3
   - `file` field
     * [X] Optional, allow missing
-    * [ ] Must be a string? (spec is not clear)
+    * [X] Must be a string
   - `sourceRoot` field
     * [X] Optional, allow missing
-    * [ ] Must be a string? (spec is not clear)
+    * [X] Must be a string
   - `sources` field
     * [X] Must be present
     * [X] Must be an array
@@ -41,14 +41,14 @@
   - `mappings` field
     * [X] Must be present
     * [X] Must be a string
-    * [ ] Empty string is valid
+    * [X] Empty string is valid
   - `ignoreList` field: see below under "Ignore List"
   - [X] Extra unrecognized fields are allowed
 * Index maps
   - ? Must be mutually exclusive with non-index map?
   - `file` field
-    * [ ] Optional, allow missing
-    * [ ] Must be a string? (spec is not clear)
+    * [X] Optional, allow missing
+    * [X] Must be a string? (spec is not clear)
   - `sections` field
     * [X] Must be present
     * [X] Must be an array
@@ -98,17 +98,17 @@
   - [X] Items not specified in the ignore list don't show up as ignored
 * Mappings semantics
   - [ ] A source map with no mappings does not map any position.
-  - [ ] A single field segment gets mapped to the correct line and column.
+  - [X] A single field segment gets mapped to the correct line and column.
   - [X] A four field segment gets mapped to the correct line and column.
   - [X] A five field segment gets mapped to the correct line and column.
   - [X] When a name is present in a segment, it is correctly mapped.
   - [X] When a source is present in a segment, it is correctly mapped.
-  - [ ] The second occurence of a field segment in a line is mapped relative to the previous one.
-  - [ ] When a new line starts, the generated column field resets to zero rather than being relative to the previous line.
-  - [ ] For fields other than the generated column, a segment field that has occured once in a previous line is mapped relatively when it occurs in the next line.
+  - [X] The second occurrence of a field segment in a line is mapped relative to the previous one.
+  - [X] When a new line starts, the generated column field resets to zero rather than being relative to the previous line.
+  - [X] For fields other than the generated column, a segment field that has occurred once in a previous line is mapped relatively when it occurs in the next line.
   - [X] Ensure that a transitive source map mapping works as expected
   - Index maps are correctly used in mappings
-    * [ ] An index map with one sub-map will map correctly.
+    * [X] An index map with one sub-map will map correctly.
     * [X] An index map with multiple sub-maps will map correctly, with appropriate offsets for the second and later sub-maps.
 * Resolution of sources
   - [ ] When `sourceRoot` is provided, it is prepended to any `sources` entries and will be mapped with the full URL.
