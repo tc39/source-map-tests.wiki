@@ -6,7 +6,7 @@
 * Encoding
   - Base64 VLQ
     * VLQs should decode correctly
-      - [X] A VLQ with a non-base64 character will fail to decode.
+      - [X] A VLQ with a non-base64 character will fail to decode. ([test](../blob/main/resources/invalid-vlq-non-base64-char.js.map))
       - [X] A VLQ with one digit and no continuation digits should decode.
       - [X] A negative VLQ with the sign bit set to 1 should decode.
       - [X] A VLQ with non-zero continuation bits (and more than one digit) should decode.
