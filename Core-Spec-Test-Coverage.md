@@ -98,7 +98,7 @@
   - [X] Ignore list entries are detected and are present ([test](../blob/main/resources/ignore-list-valid-1.js.map))
   - [X] Items not specified in the ignore list don't show up as ignored
 * Mappings semantics
-  - [ ] A source map with no mappings does not map any position.
+  - [ ] A source map with no mappings does not map any position. (negative mapping tests not supported yet)
   - [X] A single field segment gets mapped to the correct line and column. ([test](../blob/main/resources/mapping-semantics-single-field-segment.js.map))
   - [X] A four field segment gets mapped to the correct line and column. ([test](../blob/main/resources/mapping-semantics-four-field-segment.js.map))
   - [X] A five field segment gets mapped to the correct line and column. ([test](../blob/main/resources/mapping-semantics-five-field-segment.js.map))
