@@ -69,32 +69,33 @@
     - [X] Sections are in order (the spec is not 100% clear, but assumption is increasing numeric order, may need subtests) ([test](../blob/main/resources/index-map-invalid-order.js.map))
     - [X] Sections are non-overlapping (the definition of overlap is not clear, may need subtests) ([test](../blob/main/resources/index-map-invalid-overlap.js.map))
 * Mappings format
-  - [X] Each line is separated by ";"
-  - [X] A line may consist of zero segments (e.g., ";;")
-  - [X] Each line consists only of segments separated by ","
-  - [X] Must have greater than zero fields (note: many implementations don't check)
+  - [X] Each line is separated by ";", segments by "," ([test](../blob/main/resources/invalid-mapping-bad-separator.js.map))
+  - [X] A line may consist of zero segments (e.g., ";;") ([test](../blob/main/resources/valid-mapping-empty-groups.js.map))
   - [X] Must have 1, 4, or 5 fields
-  - [X] The source index must not be out of bounds of the sources array
-  - [X] The name index must not be out of bounds of the names array
+     * [X] Must have greater than zero fields ([test](../blob/main/resources/invalid-mapping-segment-with-zero-fields.js.map))
+     * [X] Cannot have 2 fields ([test](../blob/main/resources/invalid-mapping-segment-with-two-fields.js.map))
+     * [X] Cannot have 3 fields ([test](../blob/main/resources/invalid-mapping-segment-with-three-fields.js.map))
+  - [X] The source index must not be out of bounds of the sources array ([test](../blob/main/resources/invalid-mapping-segment-source-index-out-of-bounds.js.map))
+  - [X] The name index must not be out of bounds of the names array ([test](../blob/main/resources/invalid-mapping-segment-name-index-out-of-bounds.js.map))
   - Absolute VLQ values must be non-negative
-    * [X] The column must be non-negative
-    * [X] The source index must be non-negative
-    * [X] The original line must be non-negative
-    * [X] The original column must be non-negative
-    * [X] The name index must be non-negative
+    * [X] The column must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-column.js.map))
+    * [X] The source index must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-source-index.js.map))
+    * [X] The original line must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-original-line.js.map))
+    * [X] The original column must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-original-column.js.map))
+    * [X] The name index must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-name-index.js.map))
   - Relative VLQ values must be non-negative after adding to previous value
-    * [X] The column must be non-negative
-    * [X] The source index must be non-negative
-    * [X] The original line must be non-negative
-    * [X] The original column must be non-negative
-    * [X] The name index must be non-negative
+    * [X] The column must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-relative-column.js.map))
+    * [X] The source index must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-relative-source-index.js.map))
+    * [X] The original line must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-relative-original-line.js.map))
+    * [X] The original column must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-relative-original-column.js.map))
+    * [X] The name index must be non-negative ([test](../blob/main/resources/invalid-mapping-segment-negative-relative-name-index.js.map))
 * Ignore list
-  - [X] An ignore list is optional, may be missing
-  - [X] An ignore list can't be a non-array value
-    * [X] An ignore list can be empty
-    * [X] An ignore list entry must be a non-negative integer
-    * [X] An ignore list entry cannot be out-of-bounds of the sources array
-  - [X] Ignore list entries are detected and are present
+  - [X] An ignore list is optional, may be missing (many tests indirectly)
+  - [X] An ignore list can't be a non-array value ([test](../blob/main/resources/ignore-list-wrong-type-3.js.map))
+  - [X] An ignore list can be empty ([test](../blob/main/resources/ignore-list-empty.js.map))
+  - [X] An ignore list entry must be a non-negative integer ([test](../blob/main/resources/ignore-list-wrong-type-1.js.map))
+  - [X] An ignore list entry cannot be out-of-bounds of the sources array ([test](../blob/main/resources/ignore-list-out-of-bounds-1.js.map))
+  - [X] Ignore list entries are detected and are present ([test](../blob/main/resources/ignore-list-valid-1.js.map))
   - [X] Items not specified in the ignore list don't show up as ignored
 * Mappings semantics
   - [ ] A source map with no mappings does not map any position.
