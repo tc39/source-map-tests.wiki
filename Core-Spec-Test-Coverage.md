@@ -31,28 +31,28 @@
     * [X] Must be an array ([test](../blob/main/resources/sources-not-a-list-1.js.map))
     * [X] Array elements must be `null` or a string ([test](../blob/main/resources/sources-not-string-or-null.js.map))
   - `sourcesContent` field
-    * [X] Must be present
+    * [X] Optional, may be missing
     * [X] Must be an array
     * [X] Array elements must be `null` or a string
   - `names` field
-    * [X] Must be present (note: the spec implies this but implementations may not agree)
-    * [X] Must be an array
-    * [X] Array elements must be strings
+    * [X] Optional, may be missing ([test](../blob/main/resources/names-missing.js.map))
+    * [X] Must be an array ([test](../blob/main/resources/names-not-a-list-1.js.map))
+    * [X] Array elements must be strings ([test](../blob/main/resources/names-not-strings.js.map))
   - `mappings` field
     * [X] Must be present
-    * [X] Must be a string
+    * [X] Must be a string ([test](../blob/main/resources/invalid-mapping-not-a-string-1.js.map))
     * [X] Empty string is valid
   - `ignoreList` field: see below under "Ignore List"
-  - [X] Extra unrecognized fields are allowed
+  - [X] Extra unrecognized fields are allowed ([test](../blob/main/resources/unrecognized-property.js.map))
 * Index maps
-  - ? Must be mutually exclusive with non-index map?
+  - map with `sections` is treated as index map
   - `file` field
     * [X] Optional, allow missing
-    * [X] Must be a string? (spec is not clear)
+    * [X] Must be a string
   - `sections` field
     * [X] Must be present
     * [X] Must be an array
-    * [ ] An empty sections array is valid
+    * [X] An empty sections array is valid ([test](../blob/main/resources/index-map-empty-sections.js.map))
     * [X] Array elements are valid section objects
       - `offset` field
         * [X] Must be present
