@@ -47,27 +47,27 @@
 * Index maps
   - map with `sections` is treated as index map
   - `file` field
-    * [X] Optional, allow missing
-    * [X] Must be a string
+    * [X] Optional, allow missing ([test](../blob/main/resources/index-map-missing-file.js.map))
+    * [X] Must be a string ([test](../blob/main/resources/index-map-file-wrong-type-1.js.map))
   - `sections` field
-    * [X] Must be present
-    * [X] Must be an array
+    * [X] Must be present (without `"sections"` it is a regular map, so it's indirectly tested)
+    * [X] Must be an array ([test](../blob/main/resources/index-map-wrong-type-sections.js.map))
     * [X] An empty sections array is valid ([test](../blob/main/resources/index-map-empty-sections.js.map))
     * [X] Array elements are valid section objects
       - `offset` field
-        * [X] Must be present
+        * [X] Must be present ([test](../blob/main/resources/index-map-missing-offset.js.map))
         * `line` field
-          - [X] Must be present
-          - [X] Must be a number
+          - [X] Must be present ([test](../blob/main/resources/index-map-missing-offset-line.js.map))
+          - [X] Must be a number ([test](../blob/main/resources/index-map-offset-line-wrong-type.js.map))
         * `column` field
-          - [X] Must be present
-          - [X] Must be a number
+          - [X] Must be present ([test](../blob/main/resources/index-map-missing-offset-column.js.map))
+          - [X] Must be a number ([test](../blob/main/resources/index-map-offset-column-wrong-type.js.map))
       - `map` field
-        * [X] Must be present
-        * [X] Must be an object
-        * [ ] Must be a valid source map
-    - [X] Sections are in order (the spec is not 100% clear, but assumption is increasing numeric order, may need subtests)
-    - [X] Sections are non-overlapping (the definition of overlap is not clear, may need subtests)
+        * [X] Must be present ([test](../blob/main/resources/index-map-missing-map.js.map))
+        * [X] Must be an object ([test](../blob/main/resources/index-map-wrong-type-map.js.map))
+        * [X] Must be a valid source map ([test](../blob/main/resources/index-map-invalid-sub-map.js.map))
+    - [X] Sections are in order (the spec is not 100% clear, but assumption is increasing numeric order, may need subtests) ([test](../blob/main/resources/index-map-invalid-order.js.map))
+    - [X] Sections are non-overlapping (the definition of overlap is not clear, may need subtests) ([test](../blob/main/resources/index-map-invalid-overlap.js.map))
 * Mappings format
   - [X] Each line is separated by ";"
   - [X] A line may consist of zero segments (e.g., ";;")
