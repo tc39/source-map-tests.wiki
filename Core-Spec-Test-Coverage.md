@@ -17,19 +17,19 @@
     * [x] A VLQ at exactly the 32-bit size limit should be decoded (positive and negative). ([test](../blob/main/resources/valid-mapping-boundary-values.js.map))
 * Basic format
   - `version` field
-    * [X] Must be present
-    * [X] Must be a number
-    * [X] Must be 3
+    * [X] Must be present ([test](../blob/main/resources/version-missing.js.map))
+    * [X] Must be a number ([test](../blob/main/resources/version-not-a-number.js.map))
+    * [X] Must be 3 ([test](../blob/main/resources/version-too-high.js.map))
   - `file` field
-    * [X] Optional, allow missing
-    * [X] Must be a string
+    * [X] Optional, allow missing (many tests)
+    * [X] Must be a string ([test](../blob/main/resources/file-not-a-string-1.js.map))
   - `sourceRoot` field
-    * [X] Optional, allow missing
-    * [X] Must be a string
+    * [X] Optional, allow missing (many tests)
+    * [X] Must be a string ([test](../blob/main/resources/source-root-not-a-string-1.js.map))
   - `sources` field
-    * [X] Must be present
-    * [X] Must be an array
-    * [X] Array elements must be `null` or a string
+    * [X] Must be present ([test](../blob/main/resources/sources-missing.js.map))
+    * [X] Must be an array ([test](../blob/main/resources/sources-not-a-list-1.js.map))
+    * [X] Array elements must be `null` or a string ([test](../blob/main/resources/sources-not-string-or-null.js.map))
   - `sourcesContent` field
     * [X] Must be present
     * [X] Must be an array
