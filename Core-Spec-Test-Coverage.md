@@ -11,7 +11,7 @@
       - [X] A negative VLQ with the sign bit set to 1 should decode. ([test](../blob/main/resources/vlq-valid-negative-digit.js.map))
       - [X] A VLQ with non-zero continuation bits (and more than one digit) should decode. ([test](../blob/main/resources/vlq-valid-continuation-bit-present-1.js.map))
       - [X] A VLQ with a non-zero continuation bit with no further digits should fail to decode. ([test](../blob/main/resources/invalid-vlq-missing-continuation.js.map))
-      - [X] A VLQ should decode with the correct order of digits (least to most significant).
+      - [X] A VLQ should decode with the correct order of digits (least to most significant). (tested indirectly by other VLQ tests)
       - [x] A long VLQ with many trailing zero digits will decode. ([test](../blob/main/resources/valid-mapping-large-vlq.js.map))
     * [x] A VLQ exceeding the 32-bit size limit is invalid. ([test](../blob/main/resources/invalid-mapping-segment-original-column-too-large.js.map))
     * [x] A VLQ at exactly the 32-bit size limit should be decoded (positive and negative). ([test](../blob/main/resources/valid-mapping-boundary-values.js.map))
