@@ -41,7 +41,7 @@
   - `mappings` field
     * [X] Must be present
     * [X] Must be a string ([test](../blob/main/resources/invalid-mapping-not-a-string-1.js.map))
-    * [X] Empty string is valid
+    * [X] Empty string is valid ([test](../blob/main/resources/valid-mapping-empty-string.js))
   - `ignoreList` field: see below under "Ignore List"
   - [X] Extra unrecognized fields are allowed ([test](../blob/main/resources/unrecognized-property.js.map))
 * Index maps
