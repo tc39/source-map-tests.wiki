@@ -112,9 +112,9 @@
     * [X] An index map with one sub-map will map correctly. ([test](../blob/main/resources/basic-mapping-as-index-map.js.map))
     * [X] An index map with multiple sub-maps will map correctly, with appropriate offsets for the second and later sub-maps. ([test](../blob/main/resources/index-map-two-concatenated-sources.js.map))
 * Resolution of sources
-  - [ ] When `sourceRoot` is provided, it is prepended to any `sources` entries and will be mapped with the full URL.
-  - [ ] If the source URL is an absolute URL, it is resolved as an absolute URL.
-  - [ ] If the source  URL is a relative URL, it is resolved relative to the source map path.
+  - [X] When `sourceRoot` is provided, it is prepended to any `sources` entries and will be mapped with the full URL. ([test](../blob/main/resources/source-root-resolution.js.map))
+  - [ ] If the source URL is an absolute URL, it is resolved as an absolute URL. (it's hard to test this aspect of URL resolution in a platform independent way, currently not tested)
+  - [ ] If the source URL is a relative URL, it is resolved relative to the source map path. (see above)
 * Wasm support
   - [ ] Create versions of the tests that use a Wasm source.
 
