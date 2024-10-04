@@ -45,7 +45,7 @@
   - `ignoreList` field: see below under "Ignore List"
   - [X] Extra unrecognized fields are allowed ([test](../blob/main/resources/unrecognized-property.js.map))
 * Index maps
-  - map with `sections` is treated as index map
+  - map with `sections` is treated as index map (covered by tests below)
   - `file` field
     * [X] Optional, allow missing ([test](../blob/main/resources/index-map-missing-file.js.map))
     * [X] Must be a string ([test](../blob/main/resources/index-map-file-wrong-type-1.js.map))
