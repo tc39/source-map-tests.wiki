@@ -107,7 +107,7 @@
   - [X] The second occurrence of a field segment in a line is mapped relative to the previous one. ([test](../blob/main/resources/mapping-semantics-relative-1.js.map))
   - [X] When a new line starts, the generated column field resets to zero rather than being relative to the previous line. ([test](../blob/main/resources/mapping-semantics-column-reset.js.map))
   - [X] For fields other than the generated column, a segment field that has occurred once in a previous line is mapped relatively when it occurs in the next line. ([test](../blob/main/resources/mapping-semantics-relative-2.js.map))
-  - [X] Ensure that a transitive source map mapping works as expected
+  - [X] Ensure that a transitive source map mapping works as expected (see [issue 13](https://github.com/tc39/source-map-tests/issues/13))
   - Index maps are correctly used in mappings
     * [X] An index map with one sub-map will map correctly. ([test](../blob/main/resources/basic-mapping-as-index-map.js.map))
     * [X] An index map with multiple sub-maps will map correctly, with appropriate offsets for the second and later sub-maps. ([test](../blob/main/resources/index-map-two-concatenated-sources.js.map))
