@@ -115,8 +115,11 @@
   - [X] When `sourceRoot` is provided, it is prepended to any `sources` entries and will be mapped with the full URL. ([test](../blob/main/resources/source-root-resolution.js.map))
   - [ ] If the source URL is an absolute URL, it is resolved as an absolute URL. (it's hard to test this aspect of URL resolution in a platform independent way, currently not tested)
   - [ ] If the source URL is a relative URL, it is resolved relative to the source map path. (see above)
-* Wasm support
-  - [ ] Create versions of the tests that use a Wasm source.
+* Other formats
+   - Wasm support
+      * [ ] Test a generated source that is Wasm format (.wasm file with custom section).
+   - CSS
+      * [ ] Test a generated source that is a CSS file.
 
 # Proposals
 
