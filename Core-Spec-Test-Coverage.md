@@ -31,15 +31,15 @@
     * [X] Must be an array ([test](../blob/main/resources/sources-not-a-list-1.js.map))
     * [X] Array elements must be `null` or a string ([test](../blob/main/resources/sources-not-string-or-null.js.map))
   - `sourcesContent` field
-    * [X] Optional, may be missing
-    * [X] Must be an array
-    * [X] Array elements must be `null` or a string
+    * [X] Optional, may be missing ([test](../blob/main/resources/sources-content-missing.js.map))
+    * [X] Must be an array ([test](../blob/main/resources/sources-content-not-a-list-1.js.map))
+    * [X] Array elements must be `null` or a string ([test](../blob/main/resources/sources-content-not-string-or-null.js.map))
   - `names` field
     * [X] Optional, may be missing ([test](../blob/main/resources/names-missing.js.map))
     * [X] Must be an array ([test](../blob/main/resources/names-not-a-list-1.js.map))
     * [X] Array elements must be strings ([test](../blob/main/resources/names-not-strings.js.map))
   - `mappings` field
-    * [X] Must be present
+    * [X] Must be present ([test](../blob/main/resources/mappings-missing.js.map))
     * [X] Must be a string ([test](../blob/main/resources/invalid-mapping-not-a-string-1.js.map))
     * [X] Empty string is valid ([test](../blob/main/resources/valid-mapping-empty-string.js))
   - `ignoreList` field: see below under "Ignore List"
