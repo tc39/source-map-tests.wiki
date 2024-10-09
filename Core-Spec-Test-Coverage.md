@@ -125,16 +125,17 @@
 
 ## Scopes proposal
 
-* Basic format validation
+* Format validation
    - `originalScopes`
       * [ ] `originalScopes` is optional (NB: check with spec text)
       * [ ] Must be an array
       * [ ] Array items must be strings (NB: or null?)
       * [ ] The length of `originalScopes` should be less than or equal to the length of `sources`
-  - `generatedRanges`
+   - `generatedRanges`
       * [ ] `generatedRanges` is optional
       * [ ] Must be a string
-  - Decoding
-      * Original scope items
-      * Generated range items
-         - [ ] Length of an item is 1 or more
+* Decoding scopes
+   - Original scope items
+   - Generated range items
+      * [ ] Length of an item is 1 or greater
+* Scope semantics
