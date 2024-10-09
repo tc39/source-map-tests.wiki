@@ -135,7 +135,9 @@
       * [ ] `generatedRanges` is optional
       * [ ] Must be a string
 * Decoding scopes
+   - [ ] Scope strings are composed of VLQ fields, `;`, or `,`
+   - [ ] Invalid base64 characters are rejected
    - Original scope items
    - Generated range items
-      * [ ] Length of an item is 1 or greater
+      * [ ] Length of an item is 1 field or greater
 * Scope semantics
