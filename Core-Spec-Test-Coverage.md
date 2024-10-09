@@ -126,9 +126,15 @@
 ## Scopes proposal
 
 * Basic format validation
-  - `originalScopes` may be omitted (Q: must `originalScopes` and `generatedRanges` both be absent or present simultaneously?)
-  - `generatedRanges` may be omitted
-  - `originalScopes` must be an array (of strings)
-    * The length of `originalScopes` should be less than or equal to the length of `sources`
-    * Can entries be null?
-  - `generatedRanges` must be a string
+   - `originalScopes`
+      * [ ] `originalScopes` is optional (NB: check with spec text)
+      * [ ] Must be an array
+      * [ ] Array items must be strings (NB: or null?)
+      * [ ] The length of `originalScopes` should be less than or equal to the length of `sources`
+  - `generatedRanges`
+      * [ ] `generatedRanges` is optional
+      * [ ] Must be a string
+  - Decoding
+      * Original scope items
+      * Generated range items
+         - [ ] Length of an item is 1 or more
